@@ -1,0 +1,33 @@
+﻿# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests et qualité du code
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Données générées
+data/*.joblib
+
+# Modèles entraînés et résultats
+models/
+*.joblib
+
+# Configuration sensible
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
